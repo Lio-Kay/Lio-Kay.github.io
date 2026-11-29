@@ -4,22 +4,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Ilia Kopkov">
-  <meta name="description" content="Ilia Kopkov — Backend & Data Infrastructure Engineer specializing in high-throughput Python APIs, PostgreSQL optimization, message brokers, and ELT pipelines.">
-  <title>Ilia Kopkov | Backend & Data Infrastructure Engineer</title>
+  <meta name="description" content="Ilia Kopkov — Senior Backend & Data Infrastructure Engineer specializing in high-throughput Python APIs, PostgreSQL optimization, message brokers, and ELT pipelines.">
+  <title>Ilia Kopkov | Senior Backend & Data Infrastructure Engineer</title>
   <link rel="stylesheet" href="static/css/index.css">
   <link rel="icon" type="image/gif" href="static/Favicon.gif">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Ilia Kopkov | Backend & Data Infrastructure Engineer">
+  <meta property="og:title" content="Ilia Kopkov | Senior Backend & Data Infrastructure Engineer">
   <meta property="og:description" content="High-throughput Python microservices (FastAPI, Django), event-driven systems (Kafka, RabbitMQ), PostgreSQL optimization (400M+ rows), and AWS/dbt/Airflow data infrastructure.">
   <meta property="og:image" content="https://lio-kay.github.io/static/og-preview.png">
   <meta property="og:url" content="https://lio-kay.github.io/">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Ilia Kopkov | Backend & Data Infrastructure Engineer">
-  <meta name="twitter:description" content="Backend & Data Infrastructure Engineer: Python (FastAPI, Django, asyncio), PostgreSQL, Kafka, RabbitMQ, dbt, Airflow, AWS, Docker.">
+  <meta name="twitter:title" content="Ilia Kopkov | Senior Backend & Data Infrastructure Engineer">
+  <meta name="twitter:description" content="Senior Backend & Data Infrastructure Engineer: Python (FastAPI, Django, asyncio), PostgreSQL, Kafka, RabbitMQ, dbt, Airflow, AWS, Docker.">
   <meta name="twitter:image" content="https://lio-kay.github.io/static/og-preview.png">
 
   <!-- JSON-LD Structured Data (Schema.org / Person) -->
@@ -28,7 +28,7 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Ilia Kopkov",
-    "jobTitle": "Backend & Data Infrastructure Engineer",
+    "jobTitle": "Senior Backend & Data Infrastructure Engineer",
     "url": "https://lio-kay.github.io/",
     "sameAs": [
       "https://www.linkedin.com/in/ilia-kopkov/",
@@ -94,12 +94,12 @@
         <div class="hero-content">
           <p class="hero-eyebrow">Asturias, Spain (EU) &middot; Open to B2B / Autónomo Remote Contracts</p>
           <h1 id="hero-title">Ilia Kopkov</h1>
-          <h2 class="hero-role">Backend &amp; Data Infrastructure Engineer</h2>
+          <h2 class="hero-role">Senior Backend &amp; Data Infrastructure Engineer</h2>
           <p class="hero-subtitle">
             5+ years engineering high-throughput Python backend services (FastAPI, Django, asyncio), event-driven integrations (Kafka, RabbitMQ), and fault-tolerant data platforms (PostgreSQL, dbt Core, Apache Airflow, AWS) across fintech, retail, and logistics domains.
           </p>
           <div class="hero-actions">
-            <a class="btn-primary" href="https://drive.google.com/file/d/1zULx1DXzTvTKFIctZ1Eq8Z9QIioHnjie/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+            <a class="btn-primary" href="https://docs.google.com/document/d/1a-eBlsQ985uLoJl31bYwQI0MMUGCBtIxnxPUuJn92Bc/edit?usp=drive_link" target="_blank" rel="noopener noreferrer">
               View Resume
             </a>
             <a class="btn-secondary" href="https://github.com/Lio-Kay" target="_blank" rel="noopener noreferrer">
@@ -202,6 +202,59 @@
         <article class="project-card">
           <div class="project-header">
             <div>
+              <span class="project-domain">Open-Source Architecture &middot; 2026</span>
+              <h3>Multi-Broker Data Platform - End-to-End DWH &amp; FastAPI Service</h3>
+            </div>
+            <a class="btn-outline" href="https://github.com/Lio-Kay/multi-broker-dwh" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+          </div>
+          <p class="project-summary">
+            <strong>Scope:</strong> Production-grade data infrastructure platform automating multi-source external API ingestion (CoinGecko, US Treasury, GitHub), layered Medallion transformations, and low-latency REST metric delivery.
+          </p>
+          <div class="data-flow-box">
+            <span>Data Flow:</span> External APIs &rarr; Airflow 3 (Asset Triggers) &rarr; PostgreSQL (Medallion DWH via dbt) &rarr; SQLAlchemy Core &rarr; FastAPI REST Layer
+          </div>
+          <ul class="project-bullets">
+            <li><strong>Low-Latency Read Layer:</strong> Built an asynchronous REST API using FastAPI, Pydantic, and <code>SQLAlchemy Core</code> over PostgreSQL (with <code>asyncpg</code> connection pooling and <code>Alembic</code> migrations) to serve analytical aggregates without ORM serialization overhead.</li>
+            <li><strong>Event-Driven Orchestration:</strong> Containerized Apache Airflow 3 (<code>Docker Compose</code>) utilizing asset-based cascade triggers, custom Python ingestion operators (<code>httpx</code>/<code>requests</code>, <code>Pandas</code>, exponential backoff), and Astronomer Cosmos for modular dbt execution.</li>
+            <li><strong>Layered DWH Architecture:</strong> Designed a Medallion DWH (Bronze &rarr; Silver &rarr; Gold) in PostgreSQL with incremental materializations and automated data retention policies (48h Bronze, 7d Silver, 28d Gold).</li>
+            <li><strong>CI/CD &amp; Data Quality Framework:</strong> Enforced automated schema contracts, uniqueness, freshness, and non-nullability constraints via <code>dbt test</code> and <code>pytest</code>.</li>
+          </ul>
+          <ul class="tag-list project-tags">
+            <li>Python</li><li>FastAPI</li><li>SQLAlchemy Core</li><li>Pydantic</li><li>PostgreSQL</li><li>Apache Airflow 3</li><li>Astronomer Cosmos</li><li>dbt Core</li><li>Pandas</li><li>Docker Compose</li><li>GitHub Actions</li><li>pytest</li>
+          </ul>
+        </article>
+
+
+        <!-- Project 2 -->
+        <article class="project-card">
+          <div class="project-header">
+            <div>
+              <span class="project-domain">Open-Source Architecture &middot; 2026</span>
+              <h3>Async Payment Gateway - Transactional Outbox &amp; Fault-Tolerant Messaging</h3>
+            </div>
+            <a class="btn-outline" href="https://github.com/Lio-Kay/async-payment-gateway" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+          </div>
+          <p class="project-summary">
+            <strong>Scope:</strong> Asynchronous payment processing microservice implementing strict API idempotency, atomic state persistence via Transactional Outbox, and fault-tolerant webhook delivery with Dead-Letter Queues.
+          </p>
+          <div class="data-flow-box">
+            <span>Data Flow:</span> Merchant API (Idempotency-Key) &rarr; FastAPI &amp; PostgreSQL (Atomic Payment + Outbox) &rarr; Relay Worker (SKIP LOCKED) &rarr; RabbitMQ (FastStream) &rarr; Async Processor &amp; Webhook Delivery (Backoff + DLQ)
+          </div>
+          <ul class="project-bullets">
+            <li><strong>Atomic Transactional Outbox:</strong> Eliminated dual-write failure modes in PostgreSQL 16 (<code>SQLAlchemy 2.0</code> / <code>asyncpg</code>) by persisting payment records and outbox events in a single transaction, polled concurrently by a background relay worker via <code>SELECT ... FOR UPDATE SKIP LOCKED</code>.</li>
+            <li><strong>Strict API Idempotency:</strong> Implemented <code>Idempotency-Key</code> request validation returning <strong>202 Accepted</strong> on identical retries and <strong>409 Conflict</strong> on payload mismatches, preventing duplicate charges under network retries.</li>
+            <li><strong>Resilient Messaging &amp; DLQ:</strong> Built an asynchronous RabbitMQ consumer (<code>FastStream</code>) with exponential backoff retries (<strong>2s / 4s / 8s</strong>) and automatic routing of poison messages via Dead-Letter Exchange (<code>payments.dlx</code>) to <code>payments.dlq</code>.</li>
+            <li><strong>Webhook Delivery &amp; Containerization:</strong> Developed an async <code>httpx</code> webhook dispatcher with retry backoff, structured JSON logging, automated <code>Alembic</code> migrations on startup, and a full <code>pytest</code> + <code>ruff</code> suite containerized with Docker Compose (<code>uv</code>).</li>
+          </ul>
+          <ul class="tag-list project-tags">
+            <li>Python 3.12</li><li>FastAPI</li><li>SQLAlchemy 2.0</li><li>asyncpg</li><li>PostgreSQL 16</li><li>RabbitMQ</li><li>FastStream</li><li>Alembic</li><li>Transactional Outbox</li><li>httpx</li><li>Docker Compose</li><li>uv</li><li>pytest</li>
+          </ul>
+        </article>
+        
+        <!-- Project 3 -->
+        <article class="project-card">
+          <div class="project-header">
+            <div>
               <span class="project-domain">Fintech &amp; Digital Marketplace &middot; 2026–Present</span>
               <h3>Serverless Event Ingestion &amp; High-Performance API Layer</h3>
             </div>
@@ -224,33 +277,7 @@
           </ul>
         </article>
 
-        <!-- Project 2 -->
-        <article class="project-card">
-          <div class="project-header">
-            <div>
-              <span class="project-domain">Open-Source Architecture &middot; 2026</span>
-              <h3>Multi-Broker Data Platform — End-to-End DWH &amp; FastAPI Service</h3>
-            </div>
-            <a class="btn-outline" href="https://github.com/Lio-Kay/multi-broker-dwh" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
-          </div>
-          <p class="project-summary">
-            <strong>Scope:</strong> Production-grade data infrastructure platform automating multi-source external API ingestion (CoinGecko, US Treasury, GitHub), layered Medallion transformations, and low-latency REST metric delivery.
-          </p>
-          <div class="data-flow-box">
-            <span>Data Flow:</span> External APIs &rarr; Airflow 3 (Asset Triggers) &rarr; PostgreSQL (Medallion DWH via dbt) &rarr; SQLAlchemy Core &rarr; FastAPI REST Layer
-          </div>
-          <ul class="project-bullets">
-            <li><strong>Low-Latency Read Layer:</strong> Built an asynchronous REST API using FastAPI, Pydantic, and <code>SQLAlchemy Core</code> over PostgreSQL (with <code>asyncpg</code> connection pooling and <code>Alembic</code> migrations) to serve analytical aggregates without ORM serialization overhead.</li>
-            <li><strong>Event-Driven Orchestration:</strong> Containerized Apache Airflow 3 (<code>Docker Compose</code>) utilizing asset-based cascade triggers, custom Python ingestion operators (<code>httpx</code>/<code>requests</code>, <code>Pandas</code>, exponential backoff), and Astronomer Cosmos for modular dbt execution.</li>
-            <li><strong>Layered DWH Architecture:</strong> Designed a Medallion DWH (Bronze &rarr; Silver &rarr; Gold) in PostgreSQL with incremental materializations and automated data retention policies (48h Bronze, 7d Silver, 28d Gold).</li>
-            <li><strong>CI/CD &amp; Data Quality Framework:</strong> Enforced automated schema contracts, uniqueness, freshness, and non-nullability constraints via <code>dbt test</code> and <code>pytest</code>.</li>
-          </ul>
-          <ul class="tag-list project-tags">
-            <li>Python</li><li>FastAPI</li><li>SQLAlchemy Core</li><li>Pydantic</li><li>PostgreSQL</li><li>Apache Airflow 3</li><li>Astronomer Cosmos</li><li>dbt Core</li><li>Pandas</li><li>Docker Compose</li><li>GitHub Actions</li><li>pytest</li>
-          </ul>
-        </article>
-
-        <!-- Project 3 -->
+        <!-- Project 4 -->
         <article class="project-card">
           <div class="project-header">
             <div>
@@ -273,7 +300,7 @@
           </ul>
         </article>
 
-        <!-- Project 4 -->
+        <!-- Project 5 -->
         <article class="project-card">
           <div class="project-header">
             <div>
@@ -295,7 +322,7 @@
           </ul>
         </article>
 
-        <!-- Project 5 -->
+        <!-- Project 6 -->
         <article class="project-card">
           <div class="project-header">
             <div>
@@ -330,7 +357,7 @@
         </div>
         <div class="focus-item">
           <h3>Event-Driven Systems &amp; Messaging</h3>
-          <p>Building decoupled, fault-tolerant integrations with Apache Kafka, RabbitMQ, and Celery—enforcing idempotency, Dead-Letter Queues (DLQ), and exponential backoff retries.</p>
+          <p>Building decoupled, fault-tolerant integrations with Apache Kafka, RabbitMQ, and Celery - enforcing idempotency, Dead-Letter Queues (DLQ), and exponential backoff retries.</p>
         </div>
         <div class="focus-item">
           <h3>PostgreSQL Performance &amp; Layered DWH</h3>
@@ -367,7 +394,7 @@
           <span class="contact-label">GitHub</span>
           <span class="contact-value">github.com/Lio-Kay</span>
         </a>
-        <a class="contact-card" href="https://drive.google.com/file/d/1zULx1DXzTvTKFIctZ1Eq8Z9QIioHnjie/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+        <a class="contact-card" href="https://docs.google.com/document/d/1a-eBlsQ985uLoJl31bYwQI0MMUGCBtIxnxPUuJn92Bc/edit?usp=drive_link" target="_blank" rel="noopener noreferrer">
           <span class="contact-label">Resume (CV)</span>
           <span class="contact-value">Google Drive</span>
         </a>
