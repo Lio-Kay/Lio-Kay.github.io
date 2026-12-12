@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Илья Копков">
+  <meta name="description" content="Илья Копков — Senior Data инженер: ETL/ELT-пайплайны, Medallion DWH, масштабирование PostgreSQL (1.8 ТБ, 400M+ строк), dbt Core/dbt-athena, Apache Airflow (AWS MWAA), Kafka, AWS и Python.">
+  <title>Илья Копков | Senior Data инженер</title>
+  <link rel="stylesheet" href="static/css/index.css">
+  <link rel="icon" type="image/gif" href="static/Favicon.gif">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Илья Копков | Senior Data инженер">
+  <meta property="og:description" content="Senior Data Engineer: ETL/ELT-пайплайны, Medallion DWH (dbt Core, dbt-athena, AWS MWAA, Airflow), масштабирование PostgreSQL (1.8 ТБ, 400M+ строк), Apache Kafka, AWS (Lambda, S3, SQS, Glue, Athena), Kubernetes и Python.">
+  <meta property="og:image" content="https://lio-kay.github.io/static/og-preview.png">
+  <meta property="og:url" content="https://lio-kay.github.io/dt-ru">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Илья Копков | Senior Data инженер">
+  <meta name="twitter:description" content="Senior Data инженер: ETL/ELT, PostgreSQL (1.8 ТБ, 400M+ строк), dbt Core/dbt-athena, Airflow (MWAA), Kafka, AWS (Lambda, S3, SQS, Glue, Athena), Kubernetes, Python.">
+  <meta name="twitter:image" content="https://lio-kay.github.io/static/og-preview.png">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Илья Копков",
+    "jobTitle": "Senior Data инженер",
+    "url": "https://lio-kay.github.io/dt-ru",
+    "sameAs": [
+      "https://www.linkedin.com/in/ilia-kopkov/",
+      "https://github.com/Lio-Kay"
+    ],
+    "knowsAbout": [
+      "Data Engineering",
+      "ETL/ELT",
+      "PostgreSQL",
+      "dbt Core",
+      "dbt-athena",
+      "Apache Airflow",
+      "AWS MWAA",
+      "Apache Kafka",
+      "RabbitMQ",
+      "AWS",
+      "AWS Glue",
+      "PySpark",
+      "Amazon Athena",
+      "AWS SQS",
+      "Python",
+      "FastAPI",
+      "Celery",
+      "Docker",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Asturias",
+      "addressCountry": "Spain"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к основному контенту</a>
+
+  <header class="site-header">
+    <nav aria-label="Основная навигация" class="container nav-wrap">
+      <a href="#hero" class="nav-brand">Илья Копков</a>
+      <ul class="nav-list">
+        <li><a href="#stack">Стек</a></li>
+        <li><a href="#projects">Проекты</a></li>
+        <li><a href="#focus">Архитектура</a></li>
+        <li><a href="#contact">Контакты</a></li>
+        <li class="lang-switcher">
+          <a href="dt-eng.html" onclick="localStorage.setItem('dt_site_lang','en')">EN</a>
+          <span class="lang-sep">/</span>
+          <a href="dt-ru.html" class="active-lang" onclick="localStorage.setItem('dt_site_lang','ru')">RU</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="container">
+
+    <!-- HERO SECTION -->
+    <section id="hero" aria-labelledby="hero-title" class="hero-section">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Испания (ЕС) &middot; Доступность: 1 неделя &middot; ИП РФ / СЗ РФ / B2B (EU)</p>
+          <h1 id="hero-title">Илья Копков</h1>
+          <h2 class="hero-role">Senior Data инженер (ETL/ELT, DWH и Streaming)</h2>
+          <p class="hero-subtitle">
+            Более 5 лет опыта проектирования распределенных платформ данных, Medallion-архитектур DWH и отказоустойчивых ETL/ELT-пайплайнов в финтехе, ритейле и логистике. Специализируюсь на моделировании аналитических витрин, масштабировании PostgreSQL под тяжелыми аналитическими нагрузками (1.8 ТБ, таблицы фактов 400M+ строк) и построении event-driven систем инжестинга (600k+ транзакций/сутки).
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="https://docs.google.com/document/d/1GBYQXnot0aKwLFeaZO-D9MqKCOXTFyl6xtYd7HV0o90/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+              Скачать резюме
+            </a>
+            <a class="btn-secondary" href="https://github.com/Lio-Kay" target="_blank" rel="noopener noreferrer">
+              GitHub Профиль
+            </a>
+          </div>
+        </div>
+        <figure class="hero-photo-template">
+          <img src="static/PFP_Square.png" alt="Илья Копков">
+        </figure>
+      </div>
+
+      <!-- KEY IMPACT METRICS BAR -->
+      <div class="metrics-bar" aria-label="Ключевые инженерные метрики">
+        <div class="metric-item">
+          <span class="metric-value">1.8 ТБ</span>
+          <span class="metric-label">PostgreSQL 14 DWH (400M+ строк)</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value">600k+</span>
+          <span class="metric-label">Транзакций/сутки (пики 1,000+ TPS)</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value">&lt;200 мс</span>
+          <span class="metric-label">P99-задержка Core API (Hot Path)</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value">20+ / 30+</span>
+          <span class="metric-label">Production DAGs и моделей dbt Core</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH STACK SECTION -->
+    <section id="stack" aria-labelledby="stack-title">
+      <h2 id="stack-title">Технологический стек</h2>
+      <div class="stack-grid">
+        <div class="stack-group">
+          <h3>Инженерия данных и DWH</h3>
+          <ul class="tag-list">
+            <li>dbt Core / dbt-athena (Medallion, инкрементальные модели)</li>
+            <li>Apache Airflow (AWS MWAA, Airflow 3)</li>
+            <li>Astronomer Cosmos</li>
+            <li>AWS Glue (PySpark)</li>
+            <li>Моделирование данных (Kimball)</li>
+            <li>SQL / Оконные функции и CTE</li>
+            <li>dbt test и DQ-контроль</li>
+          </ul>
+        </div>
+        <div class="stack-group">
+          <h3>Базы данных и оптимизация SQL</h3>
+          <ul class="tag-list">
+            <li>PostgreSQL 14–16 (1.8 ТБ, 400M+ строк)</li>
+            <li>Amazon RDS и Amazon Athena</li>
+            <li>EXPLAIN ANALYZE</li>
+            <li>Партиционирование (pg_partman)</li>
+            <li>Индексы BRIN, частичные и составные</li>
+            <li>pg_repack и тюнинг Autovacuum</li>
+            <li>PgBouncer (Transaction Pooling)</li>
+            <li>Redis (кэш, Circuit Breaker)</li>
+          </ul>
+        </div>
+        <div class="stack-group">
+          <h3>Облако и стриминг</h3>
+          <ul class="tag-list">
+            <li>AWS Lambda (Mangum / Pure Python)</li>
+            <li>Amazon S3 / Parquet (Bronze–Gold)</li>
+            <li>AWS Glue Data Catalog</li>
+            <li>AWS HTTP API Gateway и SQS (Claim Check)</li>
+            <li>Apache Kafka (Transactional Outbox)</li>
+            <li>RabbitMQ (TTL-очереди ретраев, DLQ, FastStream)</li>
+            <li>Celery</li>
+          </ul>
+        </div>
+        <div class="stack-group">
+          <h3>Разработка, DevOps и наблюдаемость</h3>
+          <ul class="tag-list">
+            <li>Python 3.11+ (asyncio, Pydantic)</li>
+            <li>FastAPI / SQLAlchemy Core</li>
+            <li>Django REST API</li>
+            <li>Playwright (парсинг и ETL)</li>
+            <li>Docker, ECS и Kubernetes</li>
+            <li>Terraform (app-level IaC)</li>
+            <li>CI/CD (GitHub Actions / GitLab)</li>
+            <li>Prometheus, Grafana и Sentry</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="section-header">
+        <h2 id="projects-title">Избранные проекты и системы данных</h2>
+        <p class="section-note">Продуктовые платформы данных, облачные ETL/ELT-архитектуры и open-source решения с фокусом на моделирование DWH, масштабирование PostgreSQL и стриминг.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card">
+          <div class="project-header">
+            <div>
+              <span class="project-domain">Open-Source Архитектура &middot; 2026</span>
+              <h3>Платформа данных Multi-Broker — Medallion DWH и Apache Airflow 3</h3>
+            </div>
+            <a class="btn-outline" href="https://github.com/Lio-Kay/multi-broker-dwh" target="_blank" rel="noopener noreferrer">На GitHub &rarr;</a>
+          </div>
+          <p class="project-summary">
+            <strong>Масштаб:</strong> Распределенная платформа данных с нуля: сбор данных из внешних REST API (CoinGecko, казначейство США, GitHub), загрузка в PostgreSQL DWH по архитектуре Medallion и выдача агрегированных витрин через FastAPI.
+          </p>
+          <div class="data-flow-box">
+            <span>Поток данных:</span> Внешние REST API &rarr; Apache Airflow 3 (Asset Triggers) &rarr; PostgreSQL DWH (Medallion через dbt Core / Cosmos) &rarr; SQLAlchemy Core &rarr; FastAPI
+          </div>
+          <ul class="project-bullets">
+            <li><strong>Оркестрация в Airflow 3:</strong> Развернул оркестрацию модульных трансформаций <code>dbt Core</code> на <code>Apache Airflow 3</code> (<code>Astronomer Cosmos</code>) с событийными каскадными триггерами по датасетам.</li>
+            <li><strong>Medallion DWH и хранение:</strong> Спроектировал слои Bronze &rarr; Silver &rarr; Gold в PostgreSQL с инкрементальными материализациями и политиками хранения данных для каждого слоя.</li>
+            <li><strong>Высокопроизводительный API-слой:</strong> Реализовал выдачу аналитических агрегатов на FastAPI и <code>SQLAlchemy Core</code> поверх PostgreSQL без накладных расходов ORM.</li>
+            <li><strong>Контроль качества в CI/CD:</strong> Внедрил автоматические проверки схем, уникальности и полноты данных через <code>dbt test</code> и <code>pytest</code>.</li>
+          </ul>
+          <ul class="tag-list project-tags">
+            <li>Python</li><li>Apache Airflow 3</li><li>Astronomer Cosmos</li><li>dbt Core</li><li>PostgreSQL</li><li>Medallion DWH</li><li>FastAPI</li><li>SQLAlchemy Core</li><li>Docker Compose</li><li>CI/CD</li>
+          </ul>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card">
+          <div class="project-header">
+            <div>
+              <span class="project-domain">Open-Source Архитектура &middot; 2026</span>
+              <h3>Async Payment Gateway — Transactional Outbox и процессинг событий</h3>
+            </div>
+            <a class="btn-outline" href="https://github.com/Lio-Kay/async-payment-gateway" target="_blank" rel="noopener noreferrer">На GitHub &rarr;</a>
+          </div>
+          <p class="project-summary">
+            <strong>Масштаб:</strong> Асинхронный микросервис процессинга платежей на Python 3.12, исключающий dual-write за счет паттерна Transactional Outbox и обеспечивающий гарантированную доставку событий через DLQ.
+          </p>
+          <div class="data-flow-box">
+            <span>Поток данных:</span> Merchant API (Idempotency-Key) &rarr; FastAPI и PostgreSQL 16 (Payment + Outbox) &rarr; Relay Worker (SKIP LOCKED) &rarr; RabbitMQ (FastStream) &rarr; Async-обработка и DLQ
+          </div>
+          <ul class="project-bullets">
+            <li><strong>Атомарный Transactional Outbox:</strong> Исключил проблему dual-write в PostgreSQL 16 (<code>SQLAlchemy 2.0</code> / <code>asyncpg</code>) с конкурентной вычиткой событий воркером через <code>FOR UPDATE SKIP LOCKED</code>.</li>
+            <li><strong>Строгая идемпотентность:</strong> Реализовал валидацию по заголовку <code>Idempotency-Key</code> со строгой семантикой <strong>202 / 409</strong>, предотвращая дублирование обработки событий при повторах.</li>
+            <li><strong>Отказоустойчивая доставка:</strong> Построил асинхронный обработчик RabbitMQ (<code>FastStream</code>) с экспоненциальными повторами и маршрутизацией сбойных вебхуков в Dead-Letter Queue (DLQ).</li>
+          </ul>
+          <ul class="tag-list project-tags">
+            <li>Python 3.12</li><li>FastAPI</li><li>SQLAlchemy 2.0</li><li>asyncpg</li><li>PostgreSQL 16</li><li>RabbitMQ</li><li>FastStream</li><li>Transactional Outbox</li><li>Docker Compose</li>
+          </ul>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card">
+          <div class="project-header">
+            <div>
+              <span class="project-domain">Финтех и глобальная аналитика &middot; 02/2026–н.в.</span>
+              <h3>Dual-Path Claim Check инжестинг и облачный AWS Lakehouse DWH</h3>
+            </div>
+            <span class="badge-private">Коммерческий NDA | Remote, Кипр</span>
+          </div>
+          <p class="project-summary">
+            <strong>Масштаб:</strong> Serverless-платформа раздельного инжестинга и облачный AWS Lakehouse на <strong>600k+ B2B-транзакций/сутки</strong> (пики <strong>1,000+ TPS</strong>, архив <strong>~180M транзакций</strong> в S3 Parquet) с горячим окном <strong>45 дней в RDS</strong> и холодным DWH на S3/Athena.
+          </p>
+          <div class="data-flow-box">
+            <span>Поток данных:</span> HTTP API Gateway &rarr; Ingest Lambda (FastAPI/Mangum) &rarr; S3 Bronze &rarr; [Hot Path: S3 Event &rarr; SQS &rarr; Worker Lambda &rarr; PgBouncer (ECS) &rarr; RDS (45 дн.)] и [Cold Path: AWS MWAA &rarr; Glue (PySpark) &rarr; S3 Silver/Gold (dbt-athena) &rarr; Amazon Athena]
+          </div>
+          <ul class="project-bullets">
+            <li><strong>Dual-Path Claim Check инжестинг:</strong> Построил push-инжестинг за <code>AWS WAF</code> и <code>HTTP API Gateway</code> на <code>Ingest Lambda</code> (<code>FastAPI</code>, <code>Mangum</code>, <code>Pydantic</code>) с записью gzip-батчей напрямую в <code>S3 Bronze</code> (без подключений к БД и dual-write) и развязкой записи в RDS через <code>S3 Event &rarr; SQS (Claim Check + DLQ) &rarr; Worker Lambda</code> (pure Python/<code>asyncio</code>/<code>aioboto3</code>, <code>Reserved Concurrency = 25</code>, <code>asyncpg</code>), сгладив пики <strong>1,000+ TPS</strong> без постоянных EC2-мощностей.</li>
+            <li><strong>Холодный Lakehouse и DWH:</strong> Спроектировал пакетные ELT-пайплайны в <code>AWS MWAA</code> (<strong>20+ DAGs</strong>), <code>AWS Glue</code> (<code>PySpark</code> + Job Bookmarks для компакции <code>.json.gz</code> в Parquet <code>S3 Silver</code> и обновления Glue Data Catalog) и <code>dbt-athena</code> (<code>insert_overwrite</code> по скользящим <code>dt</code>-партициям) с витринами <code>S3 Gold</code> для <code>Amazon Athena</code>.</li>
+            <li><strong>Оптимизация RDS и Core API:</strong> Вынес 30-дневные агрегаты партнеров в S3/Athena DWH, развернул <code>PgBouncer</code> в <code>Amazon ECS</code> (transaction pooling в разных AZ), упростил CTE в Core API и добавил частичный составной индекс (<code>CREATE INDEX CONCURRENTLY ... WHERE status = 'completed'</code>), снизив CPU RDS на <strong>~20%</strong> и удержав P99 Core API <strong>&lt;200 мс</strong>.</li>
+            <li><strong>MWAA, сверки и DQ-контроль:</strong> Поддерживал <strong>20+ production DAGs</strong> (кастомные Python-операторы сбора публичных API, ночной purge записей &gt;45 дней чанками и ночная сверка <code>batch_id</code> между S3 и RDS), внедрил наблюдаемость <code>Prometheus</code>/<code>Grafana</code> и проверки <code>dbt test</code> (uniqueness, relationships, nulls), снизив сбои DAGs на <strong>~15%</strong>.</li>
+          </ul>
+          <ul class="tag-list project-tags">
+            <li>AWS MWAA</li><li>AWS Glue (PySpark)</li><li>Amazon Athena</li><li>dbt-athena</li><li>AWS Lambda</li><li>Amazon S3 / Parquet</li><li>AWS SQS (Claim Check)</li><li>Amazon RDS (PostgreSQL)</li><li>PgBouncer (ECS)</li><li>FastAPI / Mangum</li><li>Terraform (app-level)</li><li>Prometheus &amp; Grafana</li><li>Sentry</li>
+          </ul>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card">
+          <div class="project-header">
+            <div>
+              <span class="project-domain">Федеральная аптечная сеть (2000+ аптек) &middot; 01/2024–01/2026</span>
+              <h3>PostgreSQL 14 DWH (1.8 ТБ), миграция с legacy и парсинг конкурентов</h3>
+            </div>
+            <span class="badge-private">Коммерческий NDA | Мелодия Здоровья</span>
+          </div>
+          <p class="project-summary">
+            <strong>Масштаб:</strong> Корпоративное хранилище <strong>PostgreSQL 14 DWH объемом 1.8 ТБ</strong> (<strong>400M+ строк</strong>, <strong>30+ моделей dbt Core</strong>) по 2000+ аптекам, модернизация legacy-таблиц и ETL-парсинг рыночных цен.
+          </p>
+          <div class="data-flow-box">
+            <span>Поток данных:</span> 1С ERP и 6 сайтов конкурентов (Playwright) &rarr; Python 3.11 ETL и Pydantic &rarr; PostgreSQL 14 (1.8 ТБ, pg_partman, BRIN) &rarr; dbt Core (30+ моделей) &rarr; Быстрые BI-витрины
+          </div>
+          <ul class="project-bullets">
+            <li><strong>Масштабирование PostgreSQL DWH:</strong> Спроектировал и масштабировал <strong>PostgreSQL 14 DWH объемом 1.8 ТБ</strong> (<strong>400M+ строк</strong>, <strong>30+ моделей dbt Core</strong>) по 2000+ аптекам: партиционирование исторических таблиц по дате (<code>pg_partman</code>), индексы <code>BRIN</code> строго на append-only партициях (с сохранением B-Tree на горячих таблицах), ночной <code>pg_repack</code> на непартиционированных таблицах и инкрементальные витрины <code>delete+insert</code> со скользящим окном 3–7 дней, ускорив BI-запросы <strong>с минут до долей секунды</strong>.</li>
+            <li><strong>Миграция с legacy Java/SQL и governance:</strong> Провел <strong>3-месячную поэтапную миграцию 20+ ключевых таблиц</strong> на контейнеризированный Python 3.11 и <code>dbt Core</code> со <strong>100% сверкой напрямую с 1С ERP</strong> (legacy Java использовалась только как diff-инструмент через <code>FULL OUTER JOIN</code>); перевел аналитика на Git/PR + <code>dbt test</code> и настроил governance БД (<code>SELECT</code>-only витрины, sandbox-схема, <code>statement_timeout</code>).</li>
+            <li><strong>Парсинг и ETL конкурентов:</strong> Построил пайплайны парсинга по <strong>6 сайтам конкурентов</strong> на <code>Playwright</code> (перехват внутренних JSON через <code>page.on("response")</code>, резидентные прокси, изолированные контексты по городам) и <code>Pydantic</code>-карантином layout-drift, блокирующим битые загрузки с сохранением последних валидных цен (<code>stale</code>).</li>
+          </ul>
+          <ul class="tag-list project-tags">
+            <li>PostgreSQL 14 (1.8 ТБ)</li><li>dbt Core</li><li>pg_partman</li><li>Индексы BRIN</li><li>pg_repack</li><li>Python 3.11</li><li>Playwright</li><li>Pydantic</li><li>Docker</li>
+          </ul>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card">
+          <div class="project-header">
+            <div>
+              <span class="project-domain">Интеграции e-commerce (2000+ аптек) &middot; 01/2024–01/2026</span>
+              <h3>Событийная интеграционная шина 1С ERP и Яндекс.Еда/Доставка</h3>
+            </div>
+            <span class="badge-private">Коммерческий NDA | Мелодия Здоровья</span>
+          </div>
+          <p class="project-summary">
+            <strong>Масштаб:</strong> Отказоустойчивый интеграционный сервис на Python, PostgreSQL и RabbitMQ для связи <strong>1С ERP</strong> с <strong>Яндекс.Еда/Доставка</strong>, обеспечивший цифровой канал продаж с долей <strong>~10% от выручки компании</strong>.
+          </p>
+          <ul class="project-bullets">
+            <li><strong>Контракты и State Machine:</strong> Описал и проаудировал строгие контракты <code>OpenAPI</code>/<code>Pydantic</code> и обменные витрины <code>dbt</code> в PostgreSQL, внедрил идемпотентность вебхуков (<code>order_id + target_status/event_id</code>) и явную <strong>State Machine</strong>, чтобы запоздавшие вебхуки <code>CANCELLED</code> не перезаписывали финальный статус <code>DELIVERED</code>.</li>
+            <li><strong>Отказоустойчивые очереди и буферизация 1С:</strong> Реализовал экспоненциальные повторы в <code>RabbitMQ</code> через <strong>цепочку TTL-очередей (10с &rarr; 1м &rarr; 5м) + DLX &rarr; DLQ</strong> с алертами, обеспечив буферизацию многочасовых простоев <strong>1С ERP</strong> без потери данных и выдачу последнего валидного снимка остатков/цен из DWH на витрину.</li>
+          </ul>
+          <ul class="tag-list project-tags">
+            <li>Python</li><li>PostgreSQL</li><li>RabbitMQ (TTL-ретраи / DLQ)</li><li>State Machine</li><li>dbt Core</li><li>OpenAPI</li><li>Pydantic</li><li>Docker</li>
+          </ul>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="project-card">
+          <div class="project-header">
+            <div>
+              <span class="project-domain">Логистика и курьерская сеть &middot; 09/2021–12/2023</span>
+              <h3>B2B-шлюз трекинга, упорядоченный Kafka Outbox и высоконагруженный PostgreSQL</h3>
+            </div>
+            <span class="badge-private">Коммерческий NDA | CDEK Digital</span>
+          </div>
+          <p class="project-summary">
+            <strong>Масштаб:</strong> B2B-шлюз интеграции и трекинга (накладные, тарифы, статусы посылок, исходящие вебхуки) и синхронизация биллинга, платежей и постаматов в <strong>4 ключевых микросервисах (15+ подов Kubernetes)</strong> под нагрузкой <strong>200k+ транзакций/сутки</strong> с надежностью доставки <strong>99%+</strong>.
+          </p>
+          <ul class="project-bullets">
+            <li><strong>Упорядоченный Kafka Outbox и контроль bloat:</strong> Реализовал надежную публикацию событий в корпоративную <code>Apache Kafka</code> (<code>partition_key = order_id</code>) через <strong>шардированные по ключу поллеры Transactional Outbox</strong> (<code>hashtext(order_id) % total_workers</code>) для сохранения порядка по заказу, с тюнингом <code>autovacuum</code> (<code>scale_factor = 0.01</code>), чанковой очисткой и ночным <code>pg_repack</code> после простоев Kafka.</li>
+            <li><strong>PostgreSQL, устранение N+1 и кэширование:</strong> Оптимизировал тяжелые запросы PostgreSQL (JOIN, оконные функции, батчинг, индексы), устранил N+1 деградации в DRF-сериализаторах (<code>select_related</code>/<code>prefetch_related</code> + CI-проверка <code>assertNumQueries</code>) и исключил гонки кэша через событийную инвалидацию <code>Redis</code> в <code>transaction.on_commit</code> с защитным TTL.</li>
+            <li><strong>40+ DRF API и отказоустойчивые вебхуки:</strong> Разработал и контейнеризировал <strong>40+ эндпоинтов Django REST Framework</strong> в Docker и вынес отправку клиентских вебхуков в воркеры <code>Celery</code> с экспоненциальными повторами и <strong>per-client Circuit Breaker в Redis</strong>, защитив пул воркеров от «упавших» магазинов и обеспечив <strong>99%+ надежности доставки</strong>.</li>
+          </ul>
+          <ul class="tag-list project-tags">
+            <li>Apache Kafka</li><li>Transactional Outbox</li><li>PostgreSQL</li><li>Django REST Framework</li><li>Celery</li><li>Redis (Circuit Breaker)</li><li>Kubernetes (15+ подов)</li><li>Docker</li><li>pytest</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- WHAT I FOCUS ON SECTION -->
+    <section id="focus" aria-labelledby="focus-title">
+      <h2 id="focus-title">Архитектурный фокус в Data Engineering</h2>
+      <div class="focus-grid">
+        <div class="focus-item">
+          <h3>Medallion DWH и аналитическое моделирование</h3>
+          <p>Проектирование слоистых DWH (Medallion, Kimball) на dbt Core и dbt-athena (30+ production-моделей, инкрементальные витрины) с контрактами данных и автоматическим DQ-контролем через dbt test.</p>
+        </div>
+        <div class="focus-item">
+          <h3>Масштабирование и тюнинг PostgreSQL</h3>
+          <p>Работа с аналитическими и OLTP-базами (до 1.8 ТБ, таблицы фактов 400M+ строк): партиционирование pg_partman, индексы BRIN и частичные составные, pg_repack, тюнинг autovacuum, пулинг PgBouncer и EXPLAIN ANALYZE.</p>
+        </div>
+        <div class="focus-item">
+          <h3>Облачный ETL/ELT и стриминг событий</h3>
+          <p>Оркестрация 20+ production DAGs в Apache Airflow (AWS MWAA) и пайплайнов AWS Glue (PySpark) / Athena, serverless-инжестинг S3 &rarr; SQS Claim Check и упорядоченная потоковая обработка в Apache Kafka и RabbitMQ.</p>
+        </div>
+        <div class="focus-item">
+          <h3>Наблюдаемость, IaC и бэкенд-база на Python</h3>
+          <p>Сочетание инженерии данных с разработкой кастомных операторов Airflow, FastAPI-слоев, Celery и Playwright ETL в Docker/ECS/Kubernetes под мониторингом Prometheus, Grafana и Sentry.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPACT CONTACT SECTION -->
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Контакты и ссылки</h2>
+      <address class="contact-grid">
+        <a class="contact-card" href="mailto:ilyakopkovwork@gmail.com">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">ilyakopkovwork@gmail.com</span>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/ilia-kopkov/" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">in/ilia-kopkov</span>
+        </a>
+        <a class="contact-card" href="https://t.me/Up_n_fwd" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">Telegram</span>
+          <span class="contact-value">@Up_n_fwd</span>
+        </a>
+        <a class="contact-card" href="https://api.whatsapp.com/send/?phone=79833078879" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">WhatsApp</span>
+          <span class="contact-value">+7 983 307 88 79</span>
+        </a>
+        <a class="contact-card" href="https://github.com/Lio-Kay" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">github.com/Lio-Kay</span>
+        </a>
+        <a class="contact-card" href="https://docs.google.com/document/d/1GBYQXnot0aKwLFeaZO-D9MqKCOXTFyl6xtYd7HV0o90/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">Резюме</span>
+          <span class="contact-value">Data Engineer PDF</span>
+        </a>
+      </address>
+    </section>
+
+  </main>
+</body>
+</html>
